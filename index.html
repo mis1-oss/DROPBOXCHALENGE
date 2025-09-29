@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DropBox Challenge</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background-color: #111;
+      color: #fff;
+      text-align: center;
+    }
+    .action-bar {
+      background-color: #222;
+      padding: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .action-bar h2 {
+      margin: 0;
+      color: #0ff;
+      font-size: 20px;
+    }
+    .button {
+      display: block;
+      margin: 10px auto;
+      padding: 12px 24px;
+      font-size: 16px;
+      background-color: #00ff99;
+      color: #000;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .section {
+      padding: 20px;
+    }
+    .slider {
+      display: flex;
+      overflow-x: auto;
+      gap: 10px;
+      padding: 10px;
+    }
+    .slider img {
+      width: 250px;
+      border-radius: 10px;
+    }
+    .bottom-menu {
+      background-color: #222;
+      padding: 10px;
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+    .bottom-menu button {
+      margin: 5px;
+      padding: 10px 20px;
+      font-size: 14px;
+      background-color: #0ff;
+      color: #000;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    iframe {
+      border: none;
+      width: 100%;
+      max-width: 360px;
+      height: 480px;
+      margin: 10px auto;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ACTION BAR -->
+  <div class="action-bar">
+    <button onclick="window.location.href='#menu'">🔙</button>
+    <h2>DropBox Challenge</h2>
+    <span>❤️ 3 | 🔢 Level 1</span>
+  </div>
+
+  <!-- HERO SECTION -->
+  <div class="section">
+    <h3>Game Kasual Seru</h3>
+    <p>Sentuh layar untuk menjatuhkan kotak. Jangan salah tekan!</p>
+    <button class="button" onclick="alert('Game Dimulai!')">Main Sekarang</button>
+  </div>
+
+  <!-- SLIDER PREVIEW -->
+  <div class="section">
+    <h3>Preview Background Level</h3>
+    <div class="slider">
+      <img src="bg_normal.jpg" alt="Normal">
+      <img src="bg_medium.jpg" alt="Medium">
+      <img src="bg_hard.jpg" alt="Hard">
+      <img src="bg_extreme.jpg" alt="Extreme">
+    </div>
+  </div>
+
+  <!-- HEALTH SYSTEM -->
+  <div class="section">
+    <h3>❤️ Healti Tersisa: 3</h3>
+    <button class="button" onclick="alert('Healti Ditambahkan!')">Tambah Healti</button>
+  </div>
+
+  <!-- LEADERBOARD -->
+  <div class="section">
+    <h3>Pemain Terbaik</h3>
+    <ul>
+      <li>🌟 Reyhan - 1200</li>
+      <li>🔥 Dika - 950</li>
+      <li>💥 Sari - 870</li>
+    </ul>
+    <button class="button" onclick="alert('Menampilkan Leaderboard Lengkap')">Lihat Semua</button>
+  </div>
+
+  <!-- GAME EMBED -->
+  <div class="section">
+    <h3>Mainkan Game</h3>
+    <iframe src="game/index.html"></iframe>
+    <button class="button" onclick="document.querySelector('iframe').requestFullscreen()">Fullscreen</button>
+    <button class="button" onclick="location.reload()">Restart</button>
+    <button class="button" onclick="window.location.href='#menu'">Kembali ke Menu</button>
+    <button class="button" onclick="window.location.href='https://yourdomain.com/game.apk'">Download Game</button>
+  </div>
+
+  <!-- BOTTOM MENU BAR -->
+  <div class="bottom-menu">
+    <button onclick="alert('Mulai Game')">Start</button>
+    <button onclick="alert('Lanjutkan Game')">Continue</button>
+    <button onclick="alert('Healti Ditambahkan')">Healti</button>
+    <button onclick="alert('Leaderboard Dibuka')">Leaderboard</button>
+    <button onclick="alert('Keluar dari Game')">Exit</button>
+    <button onclick="window.location.href='#menu'">Kembali</button>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="section">
+    <p>&copy; 2025 DropBox Challenge</p>
+    <p>Game kasual dari SIDEO DARISIGOA COMPANY</p>
+  </footer>
+
+</body>
+</html>
